@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery Digital | Prévia da nova hero clara</title>
+<meta name="description" content="Prévia da nova landing page do Delivery Digital: sistema completo de delivery e gestão, sem comissão por pedido, por R$ 69,90/mês.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/favicon.png">
+<style>
+@font-face{font-family:"Sora";src:url("../fonts/sora.woff2") format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --bg:#FFFDF9; --cream:#F8F4EE; --band:#F3ECE2; --card:#FFFFFF;
+  --line:#EAE2D8; --line-strong:#D6CEC3;
+  --ink:#141210; --muted:#57534E;
+  --orange:#EA580C; --orange-deep:#C2410C; --orange-soft:#FDE9DA; --orange-tint:#FFF4EC;
+  --shadow:0 20px 50px -20px rgba(20,18,16,.12);
+  --shadow-lg:0 40px 80px -30px rgba(20,18,16,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:"Sora",system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;margin:0}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+
+/* Header */
+.header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,253,249,.92);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px -24px rgba(20,18,16,.25)}
+.header-in{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand img{height:44px;width:auto}
+.nav{display:flex;gap:32px;font-size:15px;font-weight:500;color:#3F3A36}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:12px;font-weight:600;font-size:16px;border:1px solid transparent;transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s;white-space:nowrap}
+.btn-primary{background:var(--orange);color:#141210;box-shadow:0 10px 24px -14px rgba(194,65,12,.7)}
+.btn-primary:hover{background:var(--orange-deep);color:#fff;transform:translateY(-1px)}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line-strong)}
+.btn-outline:hover{border-color:var(--ink)}
+.btn .arrow{transition:transform .3s}
+.btn-outline:hover .arrow{transform:translateX(4px)}
+.btn-sm{height:44px;padding:0 18px;font-size:15px;border-radius:10px}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid rgba(234,88,12,.45);outline-offset:3px}
+
+/* Hero */
+.hero{position:relative;padding:112px 0 0;overflow:clip}
+.hero-grid{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(20,18,16,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(20,18,16,.04) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:linear-gradient(#000 0%,#000 55%,transparent 100%);mask-image:linear-gradient(#000 0%,#000 55%,transparent 100%)}
+.hero-copy{position:relative;text-align:center;max-width:1080px;margin:0 auto}
+.eyebrow{font-family:"Sora",sans-serif;font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--orange-deep);margin:0 0 18px}
+h1{font-size:clamp(38px,5.4vw,72px);line-height:1.12;letter-spacing:-.035em;max-width:880px;margin:0 auto}
+.hero-copy h1{font-size:clamp(36px,4.6vw,60px);max-width:1060px}
+.lead{font-size:clamp(17px,1.45vw,20px);line-height:1.55;color:var(--muted);max-width:640px;margin:20px auto 0}
+.ctas{display:flex;justify-content:center;gap:14px;margin-top:28px;flex-wrap:wrap}
+.facts{list-style:none;margin:28px auto 0;padding:0;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0}
+.facts li{font-size:15px;font-weight:500;color:#3F3A36;padding:4px 22px;border-left:1px solid var(--line-strong)}
+.facts li:first-child{border-left:0}
+.facts b{font-weight:600;color:var(--ink)}
+
+/* Stage */
+.stage{position:relative;margin-top:44px;padding:0 0 64px;perspective:1200px}
+.stage-wrap{position:relative;width:min(1180px,100% - 32px);margin:0 auto}
+.laptop{position:relative;width:min(780px,100%);margin:0 auto;transform-style:preserve-3d;transform-origin:50% 0%;will-change:transform}
+.laptop-lid{background:#F1ECE5;border:1px solid #DDD4C8;border-radius:18px 18px 6px 6px;padding:22px 12px 12px;box-shadow:var(--shadow-lg);position:relative}
+.laptop-cam{position:absolute;top:9px;left:50%;width:6px;height:6px;border-radius:50%;background:#CFC5B8;transform:translateX(-50%)}
+.laptop-screen{border-radius:6px;overflow:hidden;background:#fff;border:1px solid #E3DBD0;aspect-ratio:16/10}
+.laptop-screen img{width:100%;height:100%;object-fit:cover;object-position:top}
+.laptop-base{position:relative;height:18px;margin:0 -5.5%;background:linear-gradient(#E9E2D8,#D9D0C4);border-radius:0 0 16px 16px;border:1px solid #D2C8BB;border-top:0}
+.laptop-base::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:7px;background:#C9BFB2;border-radius:0 0 8px 8px}
+
+.phone{position:absolute;right:calc(50% - 480px);bottom:-40px;width:184px;background:#1F1C1A;border-radius:30px;padding:7px;box-shadow:0 30px 60px -24px rgba(20,18,16,.35);z-index:3}
+.phone-screen{border-radius:24px;overflow:hidden;aspect-ratio:780/1500;background:#fff}
+.phone-screen img{width:100%;height:100%;object-fit:cover;object-position:top}
+
+.float{position:absolute;z-index:4;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);will-change:transform}
+.float-inner{animation:bob 6s ease-in-out infinite}
+.float-right .float-inner{animation-delay:-3s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float-left{left:0;top:96px;width:300px}
+.float-right{right:0;top:20px;width:290px}
+
+.ui-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.ui-title{font-family:"Sora",sans-serif;font-size:13.5px;font-weight:600}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#166534}
+.live i{width:7px;height:7px;border-radius:50%;background:#16A34A;display:inline-block;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.45)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+
+.orders{list-style:none;margin:0;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:236px}
+.order{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.order.new-in{animation:slideIn .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slideIn{from{opacity:0;transform:translateY(-14px) scale(.97)}to{opacity:1;transform:none}}
+.order .ic{width:36px;height:36px;border-radius:10px;background:var(--orange-tint);display:grid;place-items:center;color:var(--orange-deep)}
+.order .ic svg{width:18px;height:18px}
+.order strong{display:block;font-size:13px;font-weight:600;line-height:1.3}
+.order span{display:block;font-size:12px;color:var(--muted);line-height:1.35;margin-top:2px}
+.order.is-old{opacity:.62}
+
+.kds{padding:14px 16px 16px}
+.kds-order{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.kds-order strong{font-size:13.5px;font-weight:600}
+.kds-order span{font-size:12px;color:var(--muted)}
+.kds-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:relative}
+.kds-step{text-align:center;font-size:11.5px;font-weight:500;color:#8A817A;padding-top:22px;position:relative;transition:color .3s}
+.kds-step::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #D6CEC3;transition:all .35s;z-index:1}
+.kds-step.done{color:var(--ink)}
+.kds-step.done::before{background:var(--orange);border-color:var(--orange)}
+.kds-step.current{color:var(--orange-deep);font-weight:600}
+.kds-track{position:absolute;top:6px;left:12.5%;right:12.5%;height:3px;background:#EAE2D8;border-radius:3px}
+.kds-track i{display:block;height:100%;width:0;background:var(--orange);border-radius:3px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.kds-status{margin-top:14px;padding:9px 12px;border-radius:10px;background:var(--orange-tint);color:#7C2D12;font-size:12.5px;font-weight:500;display:flex;justify-content:space-between}
+.kds-status b{font-weight:600}
+
+/* Marquee */
+.marquee{background:var(--band);border-top:1px solid #E7DDD0;border-bottom:1px solid #E7DDD0;overflow:hidden;padding:20px 0;position:relative}
+.marquee-track{display:flex;width:max-content;animation:scroll 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-group{display:flex;align-items:center;flex-shrink:0}
+.marquee-group span{font-family:"Sora",sans-serif;font-size:17px;font-weight:500;letter-spacing:-.01em;color:#2A2522;padding:0 26px;white-space:nowrap}
+.marquee-group i{width:7px;height:7px;border-radius:50%;background:var(--orange);display:inline-block;flex-shrink:0}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Bento preview */
+.preview{padding:96px 0 110px;background:var(--bg)}
+.preview-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.preview-note{font-size:13.5px;color:var(--muted);border-left:2px solid var(--orange);padding-left:12px;margin:0 0 14px}
+.preview h2{font-size:clamp(30px,3.6vw,46px);line-height:1.14}
+.preview-sub{color:var(--muted);margin:12px 0 0;max-width:520px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.bcard{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:28px;display:flex;flex-direction:column;min-width:0}
+.bcard h3{font-size:22px;line-height:1.2;margin-bottom:8px}
+.bcard p{margin:0;color:var(--muted);font-size:15px}
+.b-kds{grid-column:span 7}
+.b-pizza{grid-column:span 5}
+.b-plan{grid-column:span 12;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;background:var(--cream)}
+
+/* Kanban */
+.kanban{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;align-items:start}
+.kcol{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:150px;display:flex;flex-direction:column;gap:8px;transition:background .3s}
+.kcol h4{margin:0 0 2px;font-size:12.5px;font-weight:600;font-family:"Sora",sans-serif;display:flex;justify-content:space-between;color:#3F3A36}
+.kcol h4 em{font-style:normal;color:var(--muted);font-weight:500}
+.kitem{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12.5px;line-height:1.35;box-shadow:0 6px 16px -12px rgba(20,18,16,.25)}
+.kitem strong{display:block;font-size:13px;font-weight:600}
+.kitem span{color:var(--muted)}
+.kitem.move{animation:pop .5s cubic-bezier(.2,.8,.2,1) both;border-color:#F3C7A8}
+@keyframes pop{from{opacity:0;transform:translateX(-18px) scale(.96)}to{opacity:1;transform:none}}
+.kanban-actions{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+.kanban-actions small{color:var(--muted);font-size:13px}
+
+/* Pizza */
+.pizza-ui{margin-top:22px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pizza-half{display:grid;grid-template-columns:1fr 1fr;position:relative}
+.half{padding:18px 14px;min-height:118px;display:flex;flex-direction:column;justify-content:flex-end;transition:background .35s}
+.half small{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.half strong{font-family:"Sora",sans-serif;font-size:16px;font-weight:600;margin-top:4px;line-height:1.25}
+.half-a{background:#FFF1E4}
+.half-b{background:#FBE3CF;border-left:2px dashed #E9B48E}
+.opt-label{font-size:12.5px;font-weight:600;color:#3F3A36;margin:16px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line-strong);background:#fff;border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:500;color:#3F3A36;transition:all .2s;min-height:38px}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.pizza-sum{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+.pizza-sum b{color:var(--ink);font-weight:600}
+
+/* Plan */
+.plan-price{display:flex;align-items:baseline;gap:6px;margin:14px 0 6px}
+.plan-price b{font-family:"Sora",sans-serif;font-size:clamp(44px,5vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1.05}
+.plan-price span{color:var(--muted);font-size:17px}
+.plan-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan-list li{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:500;padding:12px 0;border-bottom:1px solid var(--line)}
+.plan-list li:last-child{border-bottom:0}
+.plan-list svg{width:18px;height:18px;color:var(--orange-deep);flex-shrink:0}
+.plan-cta{margin-top:20px}
+@media (max-width:480px){.plan-cta{white-space:normal;text-align:center;height:auto;min-height:54px;padding:12px 16px;max-width:100%}.b-plan{grid-template-columns:minmax(0,1fr)}.b-plan>*{min-width:0}}
+
+footer{border-top:1px solid var(--line);background:var(--cream);padding:28px 0}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.foot img{height:36px;width:auto}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.line-mask{display:block;overflow:hidden;padding-bottom:.06em}
+.line-mask > span{display:block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.line-mask.in > span{transform:none}
+
+@media (max-width:1100px){
+  .float-left{left:8px;width:260px}
+  .float-right{right:8px;width:250px}
+  .phone{display:none}
+}
+@media (max-width:900px){
+  .nav{display:none}
+  .b-kds,.b-pizza{grid-column:span 12}
+  .b-plan{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .desk-br{display:none}
+  .wrap{width:calc(100% - 36px)}
+  .header-in{height:64px}
+  .brand img{height:36px}
+  .header .btn-sm{height:40px;padding:0 14px;font-size:14px}
+  .hero{padding-top:96px}
+  .hero-copy{text-align:left}
+  .eyebrow{font-size:11.5px;letter-spacing:.13em}
+  .lead{margin-left:0}
+  .ctas{justify-content:flex-start;margin-top:26px}
+  .ctas .btn{width:100%}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .facts li{border-left:0;padding:11px 0;font-size:14px}
+  .facts li:nth-child(odd){border-right:1px solid var(--line);padding-right:12px}
+  .facts li:nth-child(even){padding-left:14px}
+  .facts li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .stage{margin-top:32px;perspective:none;padding-bottom:0}
+  .laptop-base{height:12px;margin:0 -3%}
+  .laptop-lid{padding:14px 7px 7px;border-radius:12px 12px 4px 4px}
+  .laptop-cam{top:5px;width:4px;height:4px}
+  .laptop-base{height:12px}
+  .stage-cards{display:grid;gap:12px;margin-top:22px}
+  .float{position:static;width:auto!important;transform:none!important}
+  .float-inner{animation:none}
+  .orders{min-height:0}
+  .marquee{padding:16px 0}
+  .marquee-group span{font-size:15px;padding:0 18px}
+  .preview{padding:64px 0 72px}
+  .bcard{padding:22px 18px}
+  .kanban{gap:8px}
+  .kcol{padding:8px;min-height:170px}
+  .kitem{padding:8px;font-size:11.5px}
+  .kitem strong{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal,.line-mask>span{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="header" id="topo">
+  <div class="wrap header-in">
+    <a class="brand" href="#topo" aria-label="Delivery Digital, início"><img src="../assets/logo-cor.webp" alt="Delivery Digital" width="720" height="342"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#previa">Recursos</a>
+      <a href="#previa">Como funciona</a>
+      <a href="https://deliverydigital.com.br/pizzariamaster" target="_blank" rel="noopener">Demo</a>
+      <a href="#plano">Plano</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://wa.me/5561996307554?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Delivery%20Digital." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="titulo">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap hero-copy">
+    <p class="eyebrow">SISTEMA COMPLETO PARA DELIVERY E GESTÃO</p>
+    <h1 id="titulo"><span class="line-mask"><span>O sistema completo do seu delivery,<br class="desk-br"> sem comissão por pedido.</span></span></h1>
+    <p class="lead reveal">Cardápio digital, PDV, tela de cozinha KDS, financeiro e pagamentos reunidos em um só painel por uma mensalidade fixa.</p>
+    <div class="ctas reveal">
+      <a class="btn btn-primary" href="https://wa.me/5561996307554?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Delivery%20Digital." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn btn-outline" href="https://deliverydigital.com.br/pizzariamaster" target="_blank" rel="noopener">Ver loja demonstrativa <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <ul class="facts reveal">
+      <li><b>R$ 69,90/mês</b> fixo</li>
+      <li><b>0% comissão</b> por pedido</li>
+      <li><b>Pedidos ilimitados</b></li>
+      <li><b>Teste de 30 dias</b></li>
+    </ul>
+  </div>
+
+  <div class="stage" id="palco">
+    <div class="stage-wrap">
+      <div class="laptop" id="notebook">
+        <div class="laptop-lid">
+          <span class="laptop-cam" aria-hidden="true"></span>
+          <div class="laptop-screen"><img src="../assets/loja-desktop.webp" alt="Loja demonstrativa Pizzaria Master no cardápio digital do Delivery Digital" width="1600" height="1000"></div>
+        </div>
+        <div class="laptop-base" aria-hidden="true"></div>
+      </div>
+
+      <div class="phone" id="celular" aria-hidden="true">
+        <div class="phone-screen"><img src="../assets/loja-mobile.webp" alt="" width="780" height="1688"></div>
+      </div>
+
+      <div class="stage-cards">
+        <div class="float float-left" data-parallax="34">
+          <div class="float-inner">
+            <div class="ui-head"><span class="ui-title">Pedidos recebidos</span><span class="live"><i></i>Ao vivo</span></div>
+            <ul class="orders" id="lista-pedidos" aria-live="off"></ul>
+          </div>
+        </div>
+
+        <div class="float float-right" data-parallax="-26">
+          <div class="float-inner">
+            <div class="ui-head"><span class="ui-title">KDS da cozinha</span><span class="live"><i></i>Ao vivo</span></div>
+            <div class="kds">
+              <div class="kds-order"><strong>Pedido 3C120001</strong><span>Retirada</span></div>
+              <div class="kds-steps" id="mini-kds">
+                <div class="kds-track"><i></i></div>
+                <div class="kds-step">Novos</div>
+                <div class="kds-step">Produção</div>
+                <div class="kds-step">Pronto</div>
+                <div class="kds-step">Em Rota</div>
+              </div>
+              <div class="kds-status"><span>Status atual</span><b id="mini-kds-status">Novos</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="marquee" aria-label="Canais e pagamentos do Delivery Digital">
+  <div class="marquee-track">
+    <div class="marquee-group" id="mq"></div>
+    <div class="marquee-group" aria-hidden="true" id="mq2"></div>
+  </div>
+</section>
+
+<section class="preview" id="previa">
+  <div class="wrap">
+    <div class="preview-top reveal">
+      <div>
+        <p class="preview-note">Prévia da nova estrutura - versão completa será construída no Lovable</p>
+        <h2>Uma amostra do que vem por aí</h2>
+        <p class="preview-sub">Três blocos da nova página, com as telas e os fluxos reais do sistema. Clique e teste.</p>
+      </div>
+    </div>
+
+    <div class="bento">
+      <article class="bcard b-kds reveal">
+        <h3>KDS e cozinha sem papel</h3>
+        <p>Os pedidos aparecem na tela da cozinha e avançam de etapa com um clique: Novos, Produção e Pronto.</p>
+        <div class="kanban" id="kanban" aria-live="polite"></div>
+        <div class="kanban-actions">
+          <button class="btn btn-primary btn-sm" id="avancar" type="button">Avançar etapa</button>
+          <small id="kanban-dica">Clique para mover o pedido 3C120001.</small>
+        </div>
+      </article>
+
+      <article class="bcard b-pizza reveal">
+        <h3>Montagem de pizza meio a meio</h3>
+        <p>O cliente escolhe dois sabores e a borda recheada direto no cardápio.</p>
+        <div class="pizza-ui">
+          <div class="pizza-half">
+            <div class="half half-a"><small>1ª metade</small><strong id="sabor-a">Calabresa</strong></div>
+            <div class="half half-b"><small>2ª metade</small><strong id="sabor-b">Frango com Catupiry</strong></div>
+          </div>
+        </div>
+        <div class="opt-label" id="lbl-a">Escolha a 1ª metade</div>
+        <div class="chips" id="chips-a" role="group" aria-labelledby="lbl-a"></div>
+        <div class="opt-label" id="lbl-b">Escolha a 2ª metade</div>
+        <div class="chips" id="chips-b" role="group" aria-labelledby="lbl-b"></div>
+        <div class="opt-label" id="lbl-borda">Borda</div>
+        <div class="chips" id="chips-borda" role="group" aria-labelledby="lbl-borda"></div>
+        <div class="pizza-sum"><span id="pizza-resumo">Meio a meio, cobrado pelo maior sabor</span><b id="borda-resumo">Borda de Catupiry</b></div>
+      </article>
+
+      <article class="bcard b-plan reveal" id="plano">
+        <div>
+          <h3>Plano único</h3>
+          <p>Uma mensalidade fixa para usar o sistema completo, sem comissão por pedido.</p>
+          <div class="plan-price"><b>R$ 69,90</b><span>/mês</span></div>
+          <a class="btn btn-primary plan-cta" href="https://wa.me/5561996307554?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Delivery%20Digital." target="_blank" rel="noopener">Começar pelo WhatsApp (61) 99630-7554</a>
+        </div>
+        <ul class="plan-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>R$ 69,90/mês fixo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>0% comissão por pedido</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Pedidos ilimitados</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Teste de 30 dias</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="../assets/logo-cor.webp" alt="Delivery Digital" width="720" height="342">
+    <span>Prévia visual da nova landing page. WhatsApp (61) 99630-7554</span>
+  </div>
+</footer>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var desktop = function(){ return window.innerWidth > 760; };
+
+  // Header
+  var header = document.querySelector('.header');
+  function onScrollHeader(){ header.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScrollHeader, {passive:true}); onScrollHeader();
+
+  // Reveal
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.15});
+  document.querySelectorAll('.reveal, .line-mask').forEach(function(el, i){
+    if(el.classList.contains('line-mask')) el.style.setProperty('--d', i);
+    io.observe(el);
+  });
+  document.querySelectorAll('.line-mask').forEach(function(el, i){ el.querySelector('span').style.transitionDelay = (i*0.12) + 's'; });
+  document.querySelector('.lead').style.transitionDelay = '.25s';
+
+  // Marquee
+  var items = ['Cardápio Digital','PWA Instalável','PDV Balcão','Comanda QR Code','Totem','KDS Cozinha','Impressão Automática','Pix Online','Mercado Pago','PagSeguro','Stripe','Asaas'];
+  var html = items.map(function(t){ return '<span>'+t+'</span><i></i>'; }).join('');
+  document.getElementById('mq').innerHTML = html + html;
+  document.getElementById('mq2').innerHTML = html + html;
+
+  // Scroll: Lenis + GSAP
+  gsap.registerPlugin(ScrollTrigger);
+  if(!reduce && window.Lenis){
+    var lenis = new Lenis({lerp:0.1, smoothWheel:true});
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(function(t){ lenis.raf(t*1000); });
+    gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click', function(ev){
+        var id = a.getAttribute('href'); if(id.length < 2) return;
+        var t = document.querySelector(id); if(!t) return;
+        ev.preventDefault(); lenis.scrollTo(t, {offset:-72});
+      });
+    });
+  }
+
+  var notebook = document.getElementById('notebook');
+  var phone = document.getElementById('celular');
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 761px)', function(){
+    if(reduce){ gsap.set(notebook, {rotateX:0, scale:1}); return; }
+    gsap.set(notebook, {rotateX:18, scale:0.94, transformPerspective:1200});
+    gsap.to(notebook, {
+      rotateX:0, scale:1, ease:'none',
+      scrollTrigger:{ trigger:'#palco', start:'top 92%', end:'top 28%', scrub:0.6 }
+    });
+    gsap.fromTo(phone, {y:60}, {y:-30, ease:'none', scrollTrigger:{ trigger:'#palco', start:'top bottom', end:'bottom top', scrub:0.6 }});
+    document.querySelectorAll('[data-parallax]').forEach(function(el){
+      var amt = parseFloat(el.getAttribute('data-parallax'));
+      gsap.fromTo(el, {y: amt}, {y: -amt, ease:'none', scrollTrigger:{ trigger:'#palco', start:'top bottom', end:'bottom top', scrub:0.6 }});
+    });
+  });
+  mm.add('(max-width: 760px)', function(){
+    gsap.set(notebook, {rotateX:0, scale:1, clearProps:'transform'});
+  });
+
+  // Animated list of orders
+  var orders = [
+    {t:'Novo pedido', s:'Pizza Meio a Meio · Retirada', k:'bag'},
+    {t:'Pedido pago via Pix Online', s:'Entrega', k:'pix'},
+    {t:'Novo pedido', s:'Combo Master · Entrega', k:'bag'},
+    {t:'Pedido pago via Pix Online', s:'Retirada', k:'pix'},
+    {t:'Novo pedido', s:'Refrigerante Lata Cola · Retirada', k:'bag'}
+  ];
+  var icons = {
+    bag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+    pix:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 9-9 9-9-9 9-9z"/><path d="M8.5 12l3.5 3.5 3.5-3.5L12 8.5 8.5 12z"/></svg>'
+  };
+  var list = document.getElementById('lista-pedidos');
+  var idx = 0;
+  function renderOrder(o, isNew){
+    var li = document.createElement('li');
+    li.className = 'order' + (isNew ? ' new-in' : '');
+    li.innerHTML = '<span class="ic">'+icons[o.k]+'</span><span><strong>'+o.t+'</strong><span>'+o.s+'</span></span>';
+    return li;
+  }
+  for(var i=2;i>=0;i--){ list.appendChild(renderOrder(orders[i], false)); idx = 3; }
+  Array.prototype.forEach.call(list.children, function(c, j){ if(j>0) c.classList.add('is-old'); });
+  if(!reduce){
+    setInterval(function(){
+      if(document.hidden) return;
+      var li = renderOrder(orders[idx % orders.length], true);
+      idx++;
+      Array.prototype.forEach.call(list.children, function(c){ c.classList.add('is-old'); });
+      list.insertBefore(li, list.firstChild);
+      while(list.children.length > 3){
+        var last = list.lastChild;
+        last.style.transition = 'opacity .4s, transform .4s';
+        last.style.opacity = '0';
+        (function(n){ setTimeout(function(){ if(n.parentNode) n.parentNode.removeChild(n); }, 380); })(last);
+        break;
+      }
+    }, 3000);
+  }
+
+  // Mini KDS
+  var steps = ['Novos','Produção','Pronto','Em Rota'];
+  var miniSteps = document.querySelectorAll('#mini-kds .kds-step');
+  var miniBar = document.querySelector('#mini-kds .kds-track i');
+  var miniStatus = document.getElementById('mini-kds-status');
+  var cur = 0;
+  function paintMini(c){
+    miniSteps.forEach(function(s, j){
+      s.classList.toggle('done', j <= c);
+      s.classList.toggle('current', j === c);
+    });
+    miniBar.style.width = (c / 3 * 100) + '%';
+    miniStatus.textContent = steps[c];
+  }
+  paintMini(0);
+  if(!reduce){
+    setInterval(function(){
+      if(document.hidden) return;
+      cur = (cur + 1) % 4;
+      if(cur === 0){ miniBar.style.transition = 'none'; }
+      else { miniBar.style.transition = ''; }
+      paintMini(cur);
+    }, 2400);
+  }
+
+  // Bento kanban
+  var cols = ['Novos','Produção','Pronto'];
+  var cards = [
+    {id:'3C120001', d:'Refrigerante Lata Cola · Retirada', col:0, hero:true},
+    {id:'3C120002', d:'Pizza Meio a Meio · Entrega', col:1},
+    {id:'3C120003', d:'Combo Master · Retirada', col:2}
+  ];
+  var kanban = document.getElementById('kanban');
+  var btn = document.getElementById('avancar');
+  var dica = document.getElementById('kanban-dica');
+  var moved = null;
+  function paintKanban(){
+    kanban.innerHTML = cols.map(function(name, c){
+      var inCol = cards.filter(function(k){ return k.col === c; });
+      return '<div class="kcol"><h4>'+name+' <em>'+inCol.length+'</em></h4>' + inCol.map(function(k){
+        return '<div class="kitem'+(moved===k.id?' move':'')+'"><strong>Pedido '+k.id+'</strong><span>'+k.d+'</span></div>';
+      }).join('') + '</div>';
+    }).join('');
+  }
+  paintKanban();
+  btn.addEventListener('click', function(){
+    var hero = cards[0];
+    moved = hero.id;
+    if(hero.col < 2){
+      hero.col++;
+      dica.textContent = 'Pedido 3C120001 agora está em ' + cols[hero.col] + '.';
+      btn.textContent = hero.col < 2 ? 'Avançar etapa' : 'Voltar para Novos';
+    } else {
+      hero.col = 0; moved = null;
+      dica.textContent = 'Clique para mover o pedido 3C120001.';
+      btn.textContent = 'Avançar etapa';
+    }
+    paintKanban();
+    moved = null;
+  });
+
+  // Pizza meio a meio
+  var sabores = ['Calabresa','Frango com Catupiry','Mussarela','Portuguesa'];
+  var bordas = ['Sem borda recheada','Catupiry','Cheddar'];
+  var state = {a:'Calabresa', b:'Frango com Catupiry', borda:'Catupiry'};
+  function chips(el, opts, key, label){
+    el.innerHTML = '';
+    opts.forEach(function(o){
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.textContent = o;
+      b.setAttribute('aria-pressed', state[key] === o ? 'true' : 'false');
+      b.addEventListener('click', function(){ state[key] = o; syncPizza(); });
+      el.appendChild(b);
+    });
+  }
+  function syncPizza(){
+    chips(document.getElementById('chips-a'), sabores, 'a');
+    chips(document.getElementById('chips-b'), sabores, 'b');
+    chips(document.getElementById('chips-borda'), bordas, 'borda');
+    document.getElementById('sabor-a').textContent = state.a;
+    document.getElementById('sabor-b').textContent = state.b;
+    document.getElementById('borda-resumo').textContent = state.borda === 'Sem borda recheada' ? 'Sem borda recheada' : 'Borda de ' + state.borda;
+  }
+  syncPizza();
+})();
+</script>
+</body>
+</html>
